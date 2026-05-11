@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4c644f;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #8fa991;
+  --color-on-primary-container: #273e2b;
+  
+  --color-secondary: #7b5455;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fdcbcb;
+  --color-on-secondary-container: #795354;
+
+  --color-background: #fff8f6;
+  --color-on-background: #1e1b19;
+  
+  --color-surface: #ffffff;
+  --color-on-surface: #1e1b19;
+  --color-surface-variant: #f5ece9;
+  --color-on-surface-variant: #434842;
+  
+  --color-outline: #737972;
+  --color-outline-variant: #c3c8c0;
+
+  --font-serif: "Newsreader", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-sans antialiased;
+  }
+}
+
+.recipe-card-shadow {
+  box-shadow: 0px 10px 30px rgba(0,0,0, 0.03);
+}
+
+.recipe-card-shadow:hover {
+  box-shadow: 0px 20px 40px rgba(143, 169, 145, 0.1);
+}
